@@ -1,4 +1,4 @@
-**Jaffa (Yaffa/Yafo) adalah kota pelabuhan kuno di pesisir Mediterania  
+**Jaffa (Yaffa/Yafo) adalah kota pelabuhan kuno di pesisir Mediterania**  
 
 ## 🌱 Makna Etis
 - Jaffa adalah **simbol peradaban Palestina yang hilang** akibat pembersihan etnis 1948.  
