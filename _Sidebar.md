@@ -17,7 +17,7 @@
 
 ---
 
-### **🐍 THE VENOM (AI FORENSICS)**
+### **🐍 THE ANACONDA PROTOCOL (AI FORENSICS)**
 * **[[Daftar-Militer-AI|🤖 Military AI Systems]]**
 * **[[Ecosystem-Map|🗺️ Zionist AI Ecosystem]]**
 * **[[Algorithm-Cannibalism|🔄 Algorithmic Bias]]**
