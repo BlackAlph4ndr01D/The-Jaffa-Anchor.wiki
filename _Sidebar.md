@@ -1,9 +1,42 @@
  
+ 
 
- [[Folder 01: Pre-1948 Archives]] (Peta kuno, foto-foto pelabuhan, dan kejayaan ekonomi jeruk Jaffa).
+### 🏛️ **STRUCTURE: THE JAFFA ANCHOR SIDEBAR**
+ 
+ 
+### **⚓ THE ANCHOR**
+* **[[Home ]]**
+* **[[ Sacred Oath]]**
 
-  [[Folder 02: The Nakba of Jaffa]] (Kesaksian pengungsian warga Jaffa lewat laut dan penghancuran identitas kota).
+---
 
-  [[Folder 03: Architectural Preservation]] (Dokumentasi rumah-rumah tua Arab di Jaffa yang sekarang "diambil alih" atau diubah fungsinya).
+### **🏛️ THE SOURCE (1948)**
+* **[[Sejarah-Jaffa|📜 Jaffa: The Lost Memory]]**
+* **[[Tall-al-Rish|🛡️ Battle of Tall al-Rish]]**
+* **[[Maritime-Legacy|🌊 Maritime & Economy]]**
 
-[[Folder 04: Cultural Footprint]] (Sastra, koran-koran lama Jaffa, dan tokoh-tokoh penting dari Yafa).
+---
+
+### **🐍 THE VENOM (AI FORENSICS)**
+* **[[Daftar-Militer-AI|🤖 Military AI Systems]]**
+* **[[Ecosystem-Map|🗺️ Zionist AI Ecosystem]]**
+* **[[Algorithm-Cannibalism|🔄 Algorithmic Bias]]**
+* **[[Project-Nimbus|☁️ Project Nimbus Hub]]**
+* **[[AI BIAS|☁️ AI TIDAK NETRAL]]**
+
+
+---
+
+### **📊 THE ARCHIVE**
+* **[[Forensic-Logs|📁 Forensic Logs]]**
+* **[[Medical-Witness|🏥 Medical Witness]]**
+* **[[Manifesto-Hati|💖 Ameena's Notes]]**
+
+---
+
+### **⚠️ STATUS**
+> **[ANCHOR: DROPPED]**
+> **[LOCATION: JAFFA]**
+> **[DATE: 26 APR 2026]**
+
+  
