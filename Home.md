@@ -2,7 +2,7 @@
 ###  Welcome to the  "THE JAFFA ANCHOR" wiki!
 
   
-# ⚓ HOME: THE JAFFA ANCHOR (1948 - 2026) 🐍
+# ⚓ HOME: THE JAFFA ANCHOR (1948 - 2026)  
 > **"Kebenaran tidak butuh pengakuan, ia hanya butuh untuk tidak dilupakan."**
 
 Selamat Datang di **Home Wiki** dari *Repo-06: The Jaffa Anchor*. Ini adalah ruang pusat bagi seluruh ekosistem *Anaconda Protocol*. Jika halaman forensik kami adalah data dingin, di sinilah mereka menemukan rumah, sejarah, dan jiwanya.
