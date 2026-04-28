@@ -11,7 +11,7 @@
 ---
 
 ### **🏛️ THE SOURCE (1948)**
-* ** [Sejarah-Jaffa|📜 Jaffa: Bride Of The Sea](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki/%F0%9F%93%9C-Jaffa:-Bride-of-the-Sea)**
+* ** [Sejarah-Jaffa](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki/%F0%9F%93%9C-Jaffa:-Bride-of-the-Sea)**
 * **[[Tall-al-Rish|🛡️ Battle of Tall al-Rish]]**
 * **[[Maritime-Legacy|🌊 Maritime & Economy]]**
 
