@@ -45,12 +45,21 @@ Dokumen ini memberikan pemahaman mendalam tentang bagaimana Jaffa, yang dikenal 
 
 Citations:
 [1] https://thisweekinpalestine.com/jaffa-the-nakba-and-resistance/
+
 [2] https://badil.org/publications/al-majdal/issues/items/41.html
+
 [3] https://www.palestineremembered.com/Jaffa/Jaffa/index.html
+
 [4] https://www.britannica.com/place/Jaffa
+
 [5] https://dayan.org/content/jaffa-1948-fall-city
+
 [6] https://www.britannica.com/place/Tel-Aviv-Yafo/History
+
 [7] https://www.routledge.com/Palestinians-in-Jerusalem-and-Jaffa-1948-A-Tale-of-Two-Cities/Radai/p/book/9780815395515
+
 [8] https://electronicintifada.net/content/jaffa-eminence-ethnic-cleansing/8088
+
 [9] https://electronicintifada.net/content/retracing-jaffas-erased-palestinian-history/16801
+
 [10] https://jazairiyya.substack.com/p/microhistories-of-the-1948-palestinian
