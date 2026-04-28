@@ -43,7 +43,7 @@ Jaffa (Yafa dalam bahasa Arab) adalah salah satu kota tertua di dunia, dikenal s
 - **Awal abad 19**: Dibangun kembali setelah masa gangguan
 - **Meningkatnya perdagangan** dengan Eropa
 
-### **Manda Inggris (1917-1948)**
+### **Masa Inggris (1917-1948)**
 - **1917**: Jaffa dan Tel Aviv direbut oleh Britania
 - **1920-an**: Tel Aviv didirikan sebagai permukiman Yahudi di utara Jaffa
 - **1933**: Populasi Tel Aviv melampaui Jaffa, menjadi kota terbesar di Palestina
