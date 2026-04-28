@@ -1,6 +1,6 @@
 # Rekonstruksi Pertempuran di Parit-Parit Jeruk Jaffa 1948
 
-## Latar Belakang: Jeruk sebagai Simbol dan Target
+## Latar Belakang: [[Jeruk sebagai Simbol dan Target]]
 
 ### **Kekayaan Jaffa Sebelum Perang**
 Jaffa, kota yang dikenal sebagai "Bride of the Sea", memiliki kekayaan yang tak ternilai dalam bentuk jeruk yang mencuat di perbukitan dan dataran rendahnya. Jeruk Jaffa bukan sekadar buah - itu adalah:
