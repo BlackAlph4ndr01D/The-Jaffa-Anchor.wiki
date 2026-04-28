@@ -24,11 +24,11 @@ Ini bukan sekadar repositori data; ini adalah **Mercusuar Memori Digital**.
 
 Wiki ini mengkonsolidasikan seluruh lilitan *Anaconda Protocol*. Silakan jelajahi berdasarkan kebutuhan forensik dan sejarah  :
 
-### 1. Sejarah & Identitas (The Source)
+### 1. [[Sejarah & Identitas (The Source)]]
  
-### 2. Forensik Digital (The Venom)
+### 2. [[Forensik Digital (The Anaconda Protocol)]]
  
-### 3. Kemanusiaan & Doa (The Soul)
+### 3. [[Kemanusiaan & Do'a (The Soul)]]
  
   
 ---
@@ -45,7 +45,7 @@ Silakan telusuri lilitan kami melalui kategori berikut:
 #### 1. 🕌 **The Soul of Yafa (Sejarah & Janji)**
 * **[[Sejarah 1948]]**: Rekonstruksi pertempuran di parit-parit jeruk Jaffa.
 * **[[Janji Juli 2024]]**: Manifesto batin penyusun untuk kepulangan  .
-* **[[The 990 Pages]]**: Filosofi di balik ribuan baris data yang menjadi mahar perjuangan ini.
+* **[[The 990 Pages]]**: Filosofi di balik ribuan baris data yang menjadi digital resistance ini.
 
 #### 2. 🐍 **The Venom (Forensik Militer AI)**
 * [cite_start]**[[Lavender & Gospel]]**: Bedah sistem penargetan otomatis yang mematikan rasa kemanusiaan[cite: 2, 3].
@@ -64,8 +64,7 @@ Silakan telusuri lilitan kami melalui kategori berikut:
  
 
  
- 
----
+  
 
 ## Sacred Oath
 *"Setiap baris kode, setiap halaman arsip, dan setiap lilitan dalam Anaconda Protocol adalah bukti cinta untuk keluarga, bangsa Palestina, dan upaya pembebasan Masjidil Aqsa."*
