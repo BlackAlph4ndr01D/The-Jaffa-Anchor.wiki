@@ -1,8 +1,26 @@
-# Simbol Perlawanan Palestina: Jeruk vs Semangka - Analisis Komprehensif
-
+# Simbol Perlawanan Palestina: Jeruk vs Semangka  
 ## Pendahuluan: 
 
 **Jeruk dan semangka keduanya adalah simbol perlawanan Palestina, tetapi dengan konteks dan makna yang berbeda.** Keduanya memiliki peran penting dalam budaya, ekonomi, dan perjuangan Palestina, tetapi muncul dalam konteks historis yang berbeda.
+---
+
+
+
+Tentu! Jawabannya adalah **keduanya** - jeruk dan semangka adalah simbol perlawanan Palestina, tetapi dengan konteks dan makna yang berbeda.
+
+## Ringkasan Jawaban
+
+**Jeruk Jaffa** adalah simbol perlawanan Palestina yang lebih tua dan historis:
+- Muncul **sebelum 1948** sebagai simol identitas nasional dan ekonomi Palestina
+- Mewakili **kekayaan warisan** dan kebanggaan Palestina
+- Setelah 1948, berubah menjadi simol **perlawanan terhadap pengambilalihan ekonomi**
+
+**Semangka** adalah simbol perlawanan yang lebih baru:
+- Muncul **setelah 1967** sebagai respons terhadap larangan bendera Palestina
+- Mewakili **kreativitas dalam penindasan** dan ketekunan di bawah pendudukan
+- Menjadi simol **perlawanan kontemporer** melalui seni dan media sosial
+
+Jadi jeruk bukan sebagai ganti semangka, melainkan **simol komplementer** yang mewakili aspek berbeda dari perjuangan Palestina: jeruk untuk warisan dan kehilangan, semangka untuk ketekunan dan adaptasi.
 
 
 ---
@@ -188,13 +206,24 @@ Keduanya mewakili strategi perlawanan yang berbeda:
 
 ## Referensi
 
-1. **Al Jazeera** - "The fruits of Palestine and their symbolism"
-2. **TIME Magazine** - "How the Watermelon Became a Symbol of Palestinian Solidarity"
-3. **NPR** - "Watermelon: An unlikely symbol of Palestinian solidarity"
-4. **Decolonize Palestine** - Analisis kritik tentang mitos semangka
-5. **The Circular** - "The War of Watermelons and Oranges"
-6. **PBS News** - "How watermelon imagery spread around the world"
-7. **The Jakarta Post** - "How watermelon became a symbol of resistance in Palestine"
-8. **Karya Ghassan Kanafani** - "The Land of Sad Oranges"
+   
+ **Karya Ghassan Kanafani** - "The Land of Sad Oranges"
+ 
+- [Al Jazeera](https://www.aljazeera.com/news/2023/8/31/the-fruits-of-palestine-and-their-symbolism)
+[Magazine](https://time.com/6326312/watermelon-palestinian-symbol-solidarity/)
+
+- [NPR](https://www.npr.org/2024/01/08/1222718339/why-watermelons-are-symbol-of-palestinian-solidarity)
+- [The Circular](https://thecircular.org/the-war-of-watermelons-and-oranges/)
+
+- [mideastjournal](https://www.mideastjournal.org/post/how-the-watermelon-became-palestine-s-unlikely-symbol)
+
+- [watermelon became a symbol of palestinian resistance](https://www.npr.org/2023/12/19/1220210865/how-the-watermelon-became-a-symbol-of-palestinian-resistance)
+
+- [Decolonize Palestine](https://decolonizepalestine.com/myth/palestinians-used-watermelons/)
+- [PBS News](https://www.pbs.org/newshour/world/how-watermelon-imagery-a-symbol-of-solidarity-with-palestinians-spread-around-the-world)
+- [The Jakarta Post](https://www.thejakartapost.com/world/2023/11/06/how-watermelon-became-a-symbol-of-resistance-in-palestine.html)
+- [nativethreads](https://nativethreads.co/blogs/blog/the-watermelon-of-palestine-a-symbol-of-defiance-and-unity)
+
+
 
 *Dokumentasi ini menyajikan pemahaman komprehensif tentang kedua simbol perlawanan Palestina dan konteks historis mereka.*
