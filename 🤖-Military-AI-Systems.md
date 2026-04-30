@@ -1,6 +1,7 @@
-**Jejak historis Jaffa 1948 dan militer AI Zionis saat ini saling terhubung: pembersihan etnis yang menghancurkan kota Palestina itu menjadi pola awal yang kini dilanjutkan dengan teknologi algoritmik dan AI dalam operasi militer di Gaza.
+**Jejak historis Jaffa 1948 dan militer AI Zionis saat ini saling terhubung: pembersihan etnis yang menghancurkan kota Palestina itu menjadi pola awal yang kini dilanjutkan dengan teknologi algoritmik dan AI dalam operasi militer di Gaza.**
 
-** Jaffa adalah laboratorium pertama Nakba, dan militer Israel hari ini menggunakan AI untuk melanjutkan pola penghapusan sistematis.  [Academia.edu](https://www.academia.edu/5572551/Jaffa_1948_The_Fall_of_a_City_Journal_Of_Israeli_History_2011)  [Middle East Eye](https://www.middleeasteye.net/big-story/jaffa-gaza-palestinians-honour-the-dead-displaced-dispossessed)  
+**Jaffa adalah laboratorium pertama Nakba, dan militer Israel hari ini menggunakan AI untuk melanjutkan pola penghapusan sistematis.**
+  [Academia.edu](https://www.academia.edu/5572551/Jaffa_1948_The_Fall_of_a_City_Journal_Of_Israeli_History_2011)  [Middle East Eye](https://www.middleeasteye.net/big-story/jaffa-gaza-palestinians-honour-the-dead-displaced-dispossessed)  
 
 ---
 
