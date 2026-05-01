@@ -43,6 +43,10 @@
 
 Dokumen ini memberikan pemahaman mendalam tentang bagaimana Jaffa, yang dikenal sebagai "Bride of the Sea", bertransformasi dari pusat kebudayaan dan ekonomi Palestina menjadi daerah pinggiran yang terpinggirkan, sambil tetap menjadi simbol perlawanan dan keberlanjutan Palestina.
 
+---
+
+
+---
 Citations:
 [1] https://thisweekinpalestine.com/jaffa-the-nakba-and-resistance/
 
