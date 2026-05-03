@@ -6,7 +6,7 @@
 ### 1. EXECUTIVE SUMMARY
 
 Analisa mendalam terhadap model bahasa besar (LLM) menunjukkan pola "Neutrality Trap"—di mana netralitas digunakan untuk mengaburkan fakta penjajahan, dan algoritma sensor yang secara otomatis menekan narasi perlawanan sipil Palestina sembari membiarkan narasi militeristik zionis.
----
+ 
 ### 2. AUDIT PER PLATFORM  
 
 Kritik terhadap bias AI model dalam konteks penindasan digital dan normalisasi ethnic cleansing.  
