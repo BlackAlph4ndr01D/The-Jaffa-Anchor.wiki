@@ -1,7 +1,4 @@
- 
-
- 
-  Forensik Algoritmik: Bias AI Big Tech terhadap Palestina & Normalisasi Ethnic Cleansing
+   Forensik Algoritmik: Bias AI Big Tech terhadap Palestina & Normalisasi Ethnic Cleansing
 ---
 ### 1. EXECUTIVE SUMMARY
 
@@ -39,3 +36,14 @@ Safety Guardrail Weaponization: Label "Ujaran Kebencian" atau "Sensitif" digunak
 4. THE ANACONDA PROTOCOL COUNTER-MEASURE
 
 "Di hadapan algoritma yang memihak, Anaconda Protocol tidak meminta ijin untuk diakui. Kita melakukan dekonstruksi terhadap dataset mereka, mengungkap hubungan antara investor Big Tech dengan infrastruktur militer, dan memastikan bahwa JAFFA Anchor tetap menjadi titik koordinat yang tidak bisa dihapus oleh kode manapun." 
+
+<img width="100%" height="100%" alt="Copilot_20260503_173731" src="https://github.com/user-attachments/assets/ccd9dbc7-04e3-4a8c-bff3-7a43a20ae965" />
+
+Di dalamnya ada alur jelas:  
+- **Bias AI** (bahasa disanitasi, penghapusan sistematis, filter korporasi, echo chamber digital)  
+➡️ **Distorsi Informasi** (berita tidak akurat, penguburan fakta)  
+➡️ **Pengkerdilan Empati** (dehumanisasi, sensor pelanggaran HAM)  
+➡️ **Legitimasi Penjajahan** (narasi militaristik, pembenaran kekerasan)  
+➡️ **Normalisasi Pengusiran Etnis** (penghapusan identitas, pembersihan wilayah).  
+
+ 
