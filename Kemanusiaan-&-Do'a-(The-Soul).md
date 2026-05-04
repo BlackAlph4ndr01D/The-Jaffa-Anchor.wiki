@@ -1,6 +1,6 @@
   
 ### **THE SOUL OF ANACONDA: JAFFA ANCHOR AS THE GUARDIAN OF PALESTINE**
-**Dokumentasi Resmi Integrasi Spiritual & Forensik Digital**
+**Integrasi Spiritual & Forensik Digital**
  
 ---
 
