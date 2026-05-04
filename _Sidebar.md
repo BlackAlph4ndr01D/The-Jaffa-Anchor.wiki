@@ -30,7 +30,7 @@
 ### **📊 THE ARCHIVE**
 * **[[Forensic-Logs|📁 Forensic Logs]]**
 * **[[Medical-Witness|🏥 Medical Witness]]**
-* **[[Manifesto-Hati|💖 Ameena's Notes]]**
+* **[[Manifesto-Hati|💖 To my love Notes]]**
 
 ---
 
