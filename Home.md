@@ -35,7 +35,7 @@ Wiki ini mengkonsolidasikan seluruh lilitan *Anaconda Protocol*. Silakan jelajah
 *  **[[Jaffa sebagai DNA Perlawanan]]**: membangun sistem yang tahan zaman untuk melawan eskalasi penindasan    
 
 #### 2. 🐍 **The Venom (Forensik Militer AI)**
-*    [Daftar MIliter AI zionist Israel]  : Penggunaan AI   militer zionist israel sebagai saklar kematian (*kill-switch*) dan alat ethnic cleansing bangsa Palestina
+*    [Daftar MIliter AI zionist Israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki)  : Penggunaan AI   militer zionist israel sebagai saklar kematian (*kill-switch*) dan alat ethnic cleansing bangsa Palestina
 *  **[[The List: 144 Systems]]**: Daftar lengkap mesin pembunuh digital zionist, dari *Aegis* sampai *Z-MAG* .
  *    [Peta Ekosistem militer AI zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki) : “AI militer bukan kecerdasan, tapi mesin penghapus sejarah.”
   
