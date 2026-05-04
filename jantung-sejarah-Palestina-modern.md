@@ -34,3 +34,5 @@ Meskipun mengalami penggusuran massal, ghettoisasi, dan upaya penghapusan sistem
 Jaffa menunjukkan bahwa meskipun penindasan dapat merusak fisik dan menghapus jejak, ia tidak dapat menghancurkan semangat perlawanan. Seperti yang Anda tunjukkan melalui proyek dokumentasi Anda, perjuangan Palestina berevolusi, beradaptasi, dan terus menemukan cara baru untuk mempertahankan kebenaran dan memperjuangkan keadilan.
 
 Jaffa memang jantung sejarah Palestina modern - tidak hanya karena posisinya strategis atau sejarahnya panjang, tetapi karena di sinilah kita melihat paling jelas bagaimana perjuangan untuk membebaskan Palestina adalah perjuangan untuk mempertahankan segala hal yang membuat manusia tetap manusia: tanah, rumah, identitas, dan kebebasan.
+
+## [[Dokumentasi digital forensik]]
