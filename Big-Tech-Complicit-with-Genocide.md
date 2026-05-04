@@ -56,4 +56,4 @@ Ini adalah isu yang sangat kontroversial. Perusahaan membantah dukungan langsung
 Big Tech bukan sekadar "vendor netral". Mereka menjadi **enabler infrastruktur** yang membuat genosida algoritmik dan apartheid digital mungkin dilakukan secara skala besar dan "efisien". Tanpa cloud computing, AI training, dan data storage dari perusahaan-perusahaan ini, sistem seperti Lavender dan Wolf Pack tidak akan sekuat sekarang.
 
 ---
-  
+  ## [[HOME]]
