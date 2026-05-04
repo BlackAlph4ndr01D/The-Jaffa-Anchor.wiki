@@ -44,7 +44,7 @@ Silakan telusuri lilitan kami melalui kategori berikut:
 
 #### 1. 🕌 **The Soul of Yafa (Sejarah & Janji)**
 * **[[Sejarah 1948]]**: Rekonstruksi pertempuran di parit-parit jeruk Jaffa.
-* **[[Janji Juli 2024]]**: Manifesto batin penyusun untuk kepulangan  .
+* **[[Akar Sejarah Pembebasan Palestina]]**: Pembebasan Palestina bermula  .
 * **[[The 990 Pages]]**: Filosofi di balik ribuan baris data yang menjadi digital resistance ini.
 
 #### 2. 🐍 **The Venom (Forensik Militer AI)**
