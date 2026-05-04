@@ -1,5 +1,5 @@
  
-**Hubungan dengan Medical Witness Jaffa 1948:**
+**Hubungan dengan   Jaffa, akhir April 1948:**
 1. **Kontinuitas Dokumentasi:** Dari saksi mata medis ke forensik digital
 - [24 April 1948](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/24%20April%201948.md) Azan yang Terhenti di Menara Hasan Bey
 - [25 APRIL 1948](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/maritime-legacy.md) Para pemuda berkeffiyeh memandang ke arah kota
@@ -10,7 +10,7 @@
 
 
 
-2. **Evolusi Metodologi:** Dari catatan tangan ke arsip kriptografi
+2. **[[Evolusi Metodologi]]:** Dari catatan tangan ke arsip kriptografi dilanjutkan ke forensik digital
 3. **Tujuan Sama:** Mempertahankan kebenaran di tengah upaya penghapusan
 
 ---
