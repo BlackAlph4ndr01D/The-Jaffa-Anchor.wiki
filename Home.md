@@ -34,12 +34,13 @@ Wiki ini mengkonsolidasikan seluruh lilitan *Anaconda Protocol*. Silakan jelajah
 *  **[[Dokumentasi digital forensik]]**: salah satu Fase perlawanan di Jaffa mencerminkan adaptasi kreatif terhadap tekanan yang terus meningkat  
 *  **[[Jaffa sebagai DNA Perlawanan]]**: membangun sistem yang tahan zaman untuk melawan eskalasi penindasan    
 
-#### 3. 🐍 **The Venom (Forensik Militer AI)**
-*  **[[Daftar MIliter AI zionist Israel]]**: Penggunaan AI   militer zionist israel sebagai saklar kematian (*kill-switch*) dan alat ethnic cleansing bangsa Palestina
+#### 2. 🐍 **The Venom (Forensik Militer AI)**
+*    [Daftar MIliter AI zionist Israel]  : Penggunaan AI   militer zionist israel sebagai saklar kematian (*kill-switch*) dan alat ethnic cleansing bangsa Palestina
 *  **[[The List: 144 Systems]]**: Daftar lengkap mesin pembunuh digital zionist, dari *Aegis* sampai *Z-MAG* .
- *  **[[Peta Ekosistem militer AI zionist israel]]**:   
-*  **[[Kanibalisme Algoritma militer AI zionist israel]]** ketika senjata dengan teknologi paling canggih diunia memakan tuannya sendiri
-*  **[[Big Tech Complicit with Genocide]]**: Bagaimana Big Tech menyediakan awan (cloud) untuk badai genosida  
+ *    [Peta Ekosistem militer AI zionist israel](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki) : “AI militer bukan kecerdasan, tapi mesin penghapus sejarah.”
+  
+*    [Kanibalisme Algoritma militer AI zionist israel](https://github.com/BlackAlph4ndr01D/Kanibalisme-Algoritma-Militer-AI-zionist-israel-/wiki)  ketika senjata dengan teknologi paling canggih diunia memakan tuannya sendiri
+*  **[[Big Tech Complicit with Genocide]]**: Bagaimana Big Tech menyediakan awan (cloud) untuk badai genosida  dan pencaplokan wilayah Tepi Barat
 
  
 ### 3. [[Kemanusiaan & Do'a (The Soul)]]
