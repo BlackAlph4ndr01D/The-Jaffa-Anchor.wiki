@@ -106,7 +106,7 @@ Evolusi metodologi pencatatan di Jaffa mencerminkan perjalanan perjuangan Palest
 4. **Dari Fragmen ke Komprehensif:** Dari catatan sporadis ke arsip forensik yang lengkap
 
  
-- [Repo Jaffa Anchor](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor) dan [wikipage Jaffa Anchor](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki)    adalah bagian dari evolusi ini - bukan hanya dokumentasi sejarah, tetapi sistem perlindungan yang dirancang khusus untuk menghadapi tantangan digital kontemporer. 
+- [Repo 'Jaffa Anchor'](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor) dan [wikipage 'Jaffa Anchor'](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki)    adalah bagian dari evolusi ini - bukan hanya dokumentasi sejarah, tetapi sistem perlindungan yang dirancang khusus untuk menghadapi tantangan digital kontemporer. 
 - Ini adalah salah satu bentuk perlawanan digital, dengan menggabungkan warisan catatan tangan tradisional dengan teknologi forensik modern untuk melindungi kebenaran Palestina dari penghapusan digital.
 
 - Metodologi   ini, diharapkan  tidak hanya merevolusi dokumentasi sejarah pembebasan Palestina yang dimulai  di Jaffa, tetapi juga menetapkan standar baru untuk dokumentasi sejarah penjajahan di seluruh dunia.
