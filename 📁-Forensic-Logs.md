@@ -1,6 +1,15 @@
  
 **Hubungan dengan Medical Witness Jaffa 1948:**
 1. **Kontinuitas Dokumentasi:** Dari saksi mata medis ke forensik digital
+- [24 April 1948](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/24%20April%201948.md) Azan yang Terhenti di Menara Hasan Bey
+- [25 APRIL 1948](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/maritime-legacy.md) Para pemuda berkeffiyeh memandang ke arah kota
+-  [26–27 APRIL 1948](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/1948-tall-al-rish.md): Dua hari di antara bukit dan rumah sakit
+- [26-27 April](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/blob/main/medical-witness.md) senja muram di Jaffa ; kesaksian tenaga kesehatan
+
+
+
+
+
 2. **Evolusi Metodologi:** Dari catatan tangan ke arsip kriptografi
 3. **Tujuan Sama:** Mempertahankan kebenaran di tengah upaya penghapusan
 
@@ -36,7 +45,7 @@
 | 2026‑04‑30 | Publikasi Wiki “Jaffa Anchor” | GitHub Repo | Commit log, hash SHA‑256 | Arsip digital untuk pelacakan narasi | [Aktif (repo publik)](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki) |
 
 ---
-**Tabel Kronologis yang Powerful:**
+**Tabel Kronologis  :**
 
 **1948-05-14 - Pengusiran Massal:**
 - **Bukti:** Arsip UNRWA, foto udara RAF
