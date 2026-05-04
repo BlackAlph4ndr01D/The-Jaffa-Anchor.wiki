@@ -17,7 +17,7 @@ Berdasarkan hasil pencarian dan analisis mendalam, penyusun telah menyoroti evol
 
 **3. Era Arsip Kriptografi (2010-an - Sekarang):**
 - **Teknologi Blockchain:** Penggunaan teknologi blockchain untuk mencatat transaksi dan kepemilikan properti
-- **Hash SHA-256:** Enkripsi dan verifikasi integritas data dokumen penting
+- **[[Hash SHA-256]]:** Enkripsi dan verifikasi integritas data dokumen penting
 - **Dekentralisasi:** Penyimpanan data di multiple lokasi untuk mencegah penghapunan tunggal
 - **Keunggulan:** Keamanan, transparansi, dan ketahanan terhadap sensor
 
