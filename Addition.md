@@ -95,6 +95,6 @@ Berdasarkan urgensi dan dampak, saya rekomendasikan fokus pada:
 
  
 
-###  penyusun berupaya untuk memperkuat arsip digital  tentang sejarah Jaffa secara komprehensif. Penambahan-penambahan ini akan membuat The Jaffa Anchor tidak hanya sebagai arsip forensik, tetapi juga sebagai gerakan global untuk melindungi kebenaran dan memperjuangkan hak-hak Palestina melalui teknologi yang paling canggih.
+***penyusun berupaya untuk memperkuat arsip digital  tentang sejarah Jaffa secara komprehensif. Penambahan-penambahan ini akan membuat The Jaffa Anchor tidak hanya sebagai arsip forensik, tetapi juga sebagai gerakan global untuk melindungi kebenaran dan memperjuangkan hak-hak Palestina melalui teknologi yang paling canggih.***
 
->> # "Setiap baris kode adalah doa, setiap analisa adalah saksi." sebagai pendekatan yang sangat kuat yang menggabungkan teknologi dengan tujuan kemanusiaan yang tinggi dan pembebasan masjidil Aqsa
+>> ### "Setiap baris kode adalah doa, setiap analisa adalah saksi." sebagai pendekatan yang sangat kuat yang menggabungkan teknologi dengan tujuan kemanusiaan yang tinggi dan pembebasan masjidil Aqsa
