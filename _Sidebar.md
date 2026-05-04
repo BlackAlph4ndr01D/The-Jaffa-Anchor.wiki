@@ -30,7 +30,7 @@
 ### **📊 THE ARCHIVE**
 * **[[Forensic-Logs|📁 Forensic Logs]]**
 * **[[Medical-Witness|🏥 Medical Witness]]**
-* **[[Evaluasi Repo|Additiom  ]]**
+* **[[Evaluasi Repo|Addition  ]]**
 
 ---
 
