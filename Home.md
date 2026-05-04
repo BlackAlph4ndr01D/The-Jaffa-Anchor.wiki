@@ -6,10 +6,7 @@
 > **"Kebenaran tidak butuh pengakuan, ia hanya butuh untuk tidak dilupakan."**
 
 Selamat Datang di **Home Wiki** dari *Repo-06: The Jaffa Anchor*. Ini adalah ruang pusat bagi seluruh ekosistem *Anaconda Protocol*. Jika halaman forensik kami adalah data dingin, di sinilah mereka menemukan rumah, sejarah, dan jiwanya.
-
  
-
-
 ---
 
 ## 🏛️ OVERVIEW: KENAPA JAFFA?
@@ -32,15 +29,16 @@ Wiki ini mengkonsolidasikan seluruh lilitan *Anaconda Protocol*. Silakan jelajah
 
  
 ### 2. [[Forensik Digital (The Anaconda Protocol)]]
-#### 1. 🐍 **The Venom (Forensik Militer AI)**
-*  **[[Lavender, Gospel & Where's Daddy]]**: Bedah sistem penargetan otomatis yang mematikan rasa kemanusiaan .
+#### 1.  🛰️ **The Digital Battlefield (Infrastruktur)**
+*  **[[Penghapusan digital kontemporer]]**: Pola penindasan yang dimulai di Jaffa menjadi template untuk penindasan di seluruh wilayah Palestina.
 *  **[[The List: 144 Systems]]**: Daftar lengkap mesin pembunuh digital zionist, dari *Aegis* sampai *Z-MAG* .
-*  **[[Anaconda Protocol Stages]]**: Memahami 4 fase penguncian AI: *Tactical Grip, Dependency Coil, Operational Suffocation, hingga Cognitive Asphyxiation*  
+*  **[[Dokumentasi digital forensik]]**: salah satu Fase perlawanan di Jaffa mencerminkan adaptasi kreatif terhadap tekanan yang terus meningkat  
 
-#### 3. 🛰️ **The Digital Battlefield (Infrastruktur)**
+#### 3. 🐍 **The Venom (Forensik Militer AI)**
+*  **[[Daftar MIliter AI zionist Israel]]**: Penggunaan AI   militer zionist israel sebagai saklar kematian (*kill-switch*) dan alat ethnic cleansing bangsa Palestina
+*  **[[Peta Ekosistem militer AI zionist israel]]**:   
+*  **[[Kanibalisme Algoritma militer AI zionist israel]]** ketika senjata dengan teknologi paling canggih diunia memakan tuannya sendiri
 *  **[[Big Tech Complicit with Genocide]]**: Bagaimana Big Tech menyediakan awan (cloud) untuk badai genosida  
-*  **[[Digital Dark Zones]]**: Analisa pemadaman internet sebagai saklar kematian (*kill-switch*) 
-*  **[[Predictive Policing]]**: Pengawasan biometrik lewat *Red Wolf* dan *Blue Wolf* 
 
  
 ### 3. [[Kemanusiaan & Do'a (The Soul)]]
