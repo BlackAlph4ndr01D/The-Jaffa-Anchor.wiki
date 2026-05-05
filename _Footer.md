@@ -1,2 +1,3 @@
-⚓ 1948-2026 | From Orange Groves of Tall al-Rish to Digital Battlefields | The Jaffa Anchor: Memory Against Erasure 🏛️ ANCHOR DROPPED | Truth Will Outlast Algorithms | Jaffa: Birthplace of Resistance
+⚓ THE JAFFA ANCHOR 1948-2026: Birthplace of Resistance | Jaffa: DNA of Palestinian Liberation    | From Orange Groves of Tall al-Rish to Digital Battlefields |   Memory Against Erasure 🏛️  | Truth Will Outlast Algorithms |   Digital Forensics as Resistance  | ANCHOR DROPPED ⚓
+
 
