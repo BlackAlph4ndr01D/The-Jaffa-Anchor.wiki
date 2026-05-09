@@ -7,7 +7,7 @@ Proyek "Jaffa Anchor"   adalah bentuk perlawanan langsung terhadap Anaconda Prot
 - **Transparansi Publik:** Membongkar sistem yang dirancang untuk rahasia
 
 **2. Identifikasi Titik Lemah:**
-Dari dokumentasi [https://github.com/BlackAlph4ndr01D], sistem seperti Anaconda Protocol memiliki kelemahan inheren:
+Dari dokumentasi [[https://github.com/BlackAlph4ndr01D]], sistem seperti Anaconda Protocol memiliki kelemahan inheren:
 - **Ketergantungan pada data** yang bisa dimanipulasi
 - **Feedback loop** yang bisa dipecah
 - **Infrastruktur cloud** yang bisa diakses secara global
@@ -85,14 +85,4 @@ Dokumentasi ini diharapkan bermanfaat dan digunakan untuk:
 
  
 ---
-Citations:
-[1] https://anaconda.org/bioconda/jaffa
-[2] https://anaconda.org/bioconda/jaffa/files
-[3] https://rdrr.io/github/stianlagstad/chimeraviz/f/README.md
-[4] https://anaconda.org/bioconda/jaffa/badges
-[5] https://anaconda.org/bioconda/jaffa/files?type=conda
-[6] https://www.reddit.com/r/Stargate/comments/1icbcxj/free_jaffa_and_ascended_beings/
-[7] https://www.gateworld.net/wiki/Jaffa_resistance
-[8] https://www.frontiersin.org/articles/10.3389/fmicb.2017.00816/full
-[9] https://bioconda.github.io/recipes/jaffa/README.html
-[10] https://github.com/Oshlack/JAFFA/issues/57
+ 
