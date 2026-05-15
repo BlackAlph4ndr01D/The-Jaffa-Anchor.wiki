@@ -49,5 +49,5 @@ Dua menit lagi.
 Dan setelah itu, tidak ada yang akan sama lagi. David Ben Gurion, memegang secarik kertas:
 
 Kita akan bersiap mendengar proklamasi Israel!
-
+## [[14 Mei 1948 , Pukul 15:58, Museum Dizengoff]]
 >> source : Whatssap Cahnnel : Risalah Amar
