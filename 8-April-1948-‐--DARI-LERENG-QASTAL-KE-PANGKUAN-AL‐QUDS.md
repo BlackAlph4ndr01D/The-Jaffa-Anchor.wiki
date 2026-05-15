@@ -70,3 +70,5 @@ Arif al-Arif, yang ikut memakamkan malam itu, menulis:
 “Kami tidak menembakkan salvo. Kami tidak memasang bendera. Kami hanya meletakkan tanah Al-Quds di atas dadanya, tanah yang ia sumpah akan ia bebaskan atau ia mati di atasnya. Ia menepati keduanya.”
 ---
 >> Source : Whatsapp Channel : Risalah Amar
+
+## [[Deir Ayyub, Ketika Sampah Eropa jadi Teror di Palestina]]
