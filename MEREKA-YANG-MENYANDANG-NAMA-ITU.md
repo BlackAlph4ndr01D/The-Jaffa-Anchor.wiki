@@ -52,6 +52,9 @@ Malam itu, Liwa’ Abdul Qadir al-Huseini menembaki tank-tank yang mengepung Muq
 Liwa’ itu dibubarkan setahun setelahnya, dan anggotanya melebur ke unit lain. Tetapi di dinding bekas markasnya di Ramallah, seseorang menulis dengan cat semprot: “Liwa’ boleh bubar. Qastal tidak.”
 
 Selain itu, untuk mengenang sang pahlawan, diadakan peringatan Yaumul Qastal terutama oleh Gerakan Fatah.
+
+<img width="max" height="max" alt="WhatsApp Image 2026-05-15 at 11 54 22" src="https://github.com/user-attachments/assets/f0368c26-0b63-4f9c-aab5-2ea313db0204" />
+
  --- 
 Setiap tanggal 8 April, sejak tahun 1995, Tepi Barat menjadi sunyi. Sekolah-sekolah di Ramallah, Birzeit, dan Al-Quds meliburkan diri. Bukan hari libur nasional. Tidak ada dekrit presiden. Ini hari yang dijaga oleh ingatan bersama.
 
@@ -65,8 +68,14 @@ Di sini Abdul Qadir gugur. Di sini Al-Quds tidak jatuh.
 Siang hari, di Universitas Birzeit, rektor membacakan nama-nama 150 orang yang berangkat bersama Abdul Qadir malam itu. Setelah setiap nama, seluruh auditorium menjawab: “Hadir!”
 
 Termasuk untuk nama-nama yang jasadnya tidak pernah ditemukan jasadnya.
+
+<img width="max" height="max" alt="WhatsApp Image 2026-05-15 at 11 54 22 (1)" src="https://github.com/user-attachments/assets/bd25490e-8879-493c-8dd8-12fdd95841df" />
+
 ---
 Sore hari, menjelang Maghrib—waktu gugurnya Abdul Qadir—seluruh kota menghentikan aktivitas selama tiga menit. Tiga menit untuk mengenang tiga jam yang ia berikan kepada Al-Quds pada 8 April 1948. Radio tidak menyiarkan musik. Masjid tidak mengumandangkan apa pun selain takbir.
+
+
+<img width="max" height="max" alt="WhatsApp Image 2026-05-15 at 11 54 22 (2)" src="https://github.com/user-attachments/assets/07613132-cbe4-4ee5-a989-404bd539a8ed" />
 
 Pada tahun 2023, seorang anak berusia 9 tahun dari Kamp Qalandia ditanya wartawan: “Mengapa kamu ikut jalan kaki ke Qastal?”  
 
@@ -74,4 +83,8 @@ Anak itu menjawab sambil menunjuk ke dadanya: “Karena Said bilang, yang punya 
 
 Yaum al-Qastal bukan peringatan kematian.  Ia peringatan tentang seorang lelaki yang membuktikan bahwa satu bukit, lima butir peluru, dan satu ikrar dapat menahan sejarah selama tiga jam!
 
+<img width="max" height="max" alt="WhatsApp Image 2026-05-15 at 11 54 23" src="https://github.com/user-attachments/assets/31f385ba-95c5-4604-be20-98d594b3d7ea" />
+
+
 >> Source : Whatsapp Channel : Risalah Amar
+
