@@ -57,4 +57,5 @@ Delapan hari lagi, Mandat berakhir. Sembilan hari lagi, Nakba diberi nama. Tapi 
 
 Nakba sudah punya alamat: di antara menara Sulaiman yang diam, Maqam Ubadah yang sepi, dan kunci yang tidak lagi membuka pintu apa pun.
 ---
+## [[7 Hari sebelum Israel berdiri]]
 >> Source : Whatssap channel : Risalah Amar
