@@ -181,5 +181,5 @@ Pintu tertutup. Ben-Gurion kembali menatap peta. Di luar, tanggal dua belas Mei 
 
 Akan diam saat Israel berdiri!
 ---
-## [[12-13 Mei 1948 di Palestina]]
+## [[12 ‐ 13 Mei 1948 di Palestina]]
 >> Sumber : Whatssap Channel : Risalah Amar
