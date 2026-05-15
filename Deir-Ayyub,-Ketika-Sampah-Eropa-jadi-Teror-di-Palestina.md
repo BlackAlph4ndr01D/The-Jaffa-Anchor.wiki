@@ -43,3 +43,5 @@ Di tanah yang sama tempat Ayyub alaihissalam diuji dengan kehilangan anak namun 
 Dan yang menjatuhkan ujiannya, adalah orang-orang yang tiga tahun lalu kehilangan segalanya kecuali nomor tanda “manusia” di lengan!
 
 >> source : Whatssap channel : Risalah Amar
+
+## [[6 Mei 1948 : Ramla – Ibukota yang Menunduk]]
