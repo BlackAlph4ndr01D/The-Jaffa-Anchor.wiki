@@ -44,4 +44,4 @@ Dan yang menjatuhkan ujiannya, adalah orang-orang yang tiga tahun lalu kehilanga
 
 >> source : Whatssap channel : Risalah Amar
 
-## [[6 Mei 1948 : Ramla – Ibukota yang Menunduk]]
+##  [6 Mei 1948 : Ramla – Ibukota yang Menunduk](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki/6-Mei-1948-:--Ramla-%E2%80%93-Ibukota-yang-Menunduk)
