@@ -72,4 +72,4 @@ Akan tetapi, ia menyadari bahwa malam itu tidak akan datang untuknya!
 
 Itulah detik-detik pertempuran Qastal yang akan melahirkan pahlawan baru!
 ---
-Source : Whatsapp Chabbel : Risalah Amar
+>> Source : Whatsapp Channel : Risalah Amar
