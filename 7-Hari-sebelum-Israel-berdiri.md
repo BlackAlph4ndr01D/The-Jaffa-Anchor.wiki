@@ -1,7 +1,7 @@
 ## 7 HARI SEBELUM ISRAEL BERDIRI. 8 MEI 1948. KAMIS DINI HARI.
 
-Tanah Suci Al-Quds belum benar-benar gelap ketika lampu-lampu di pos Inggris Talbiya dipadamkan satu per satu. 
----
+***Tanah Suci Al-Quds belum benar-benar gelap ketika lampu-lampu di pos Inggris Talbiya dipadamkan satu per satu.*** 
+ 
 Jam di pergelangan David Shaltiel menunjukkan pukul dua belas lewat satu menit. 
 
 David Shaltiel adalah komandan Distrik Yerusalem Haganah, organisasi militer utama komunitas Yahudi di Palestina. 
