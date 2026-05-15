@@ -25,6 +25,9 @@ Seorang anggota Palmach yang bersembunyi melepaskan tembakan dari jarak dekat!
 
 Tiga peluru. Dua mengenai dada, satu menembus pelipis.
 
+<img width="max" height="max" alt="WhatsApp Image 2026-05-15 at 11 54 21" src="https://github.com/user-attachments/assets/d9d30503-e35b-4900-98cd-8675bc7fc044" />
+
+
 Abdul Qadir tidak sempat mengucap sepatah kata pun. Tubuhnya roboh perlahan di lereng barat, di antara batu dan semak yang ia pertahankan sejak subuh. Sorban putihnya terlepas, lalu perlahan tertutup oleh tanah Qastal yang memerah.
 
 Tiga orang yang bersamanya segera menyeret tubuhnya ke balik tanggul, di tengah hujan peluru. Salah satu dari mereka gugur dalam upaya itu!
@@ -43,7 +46,7 @@ Tidak ada nisan, hanya sepotong kain dari sorbannya yang diikatkan pada batu seb
 Ibrahim berbisik sebelum pergi: “Tidurlah dulu di sini, ya Said. Kami belum selesai.”
 
 Pagi harinya, Qastal jatuh untuk kedua kalinya. Laporan resmi pasukan Haganah mencatat: “Komandan musuh tewas, tetapi jenazahnya tidak ditemukan.” 
-
+---
 Mereka menyisir seluruh bukit. Mereka tidak tahu bahwa orang yang mereka cari hanya terbaring beberapa ratus meter dari pos mereka, di dalam gua yang sunyi.
 
 Delapan bulan berlalu… Jasad Abdul Qadir tetap berada di gua itu. Para pejuang yang selamat tidak dapat kembali untuk mengambilnya. Garis depan telah bergeser, dan Qastal menjadi wilayah yang sepenuhnya dikuasai Haganah. 
