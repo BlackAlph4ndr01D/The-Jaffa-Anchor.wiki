@@ -38,3 +38,5 @@ Meriam “Napoleonchik” buatan tahun 1897 bicara sekali. Tank terdepan menjadi
 Dalam perang ini, Yordania paling diuntungkan. Legiun Arab 10.000 orang, digaji Inggris, dipimpin John Bagot Glubb. Raja Abdullah tidak mau maju ke Tel Aviv. Ia hanya mau Tepi Barat dan Kota Tua. Itu yang ia dapat dari perundingan bawah meja dengan Inggris dan Israel. Ia kunci Latrun, maka Yerusalem bagian Yahudi kelaparan. Ia berhenti. Ia merasa cukup. Padahal Baitul Maqdis belum kembali dimiliki, padahal ratusan ribu muslim terlunta!
 
 Tiga musuh, tiga berhenti. Mesir berhenti karena perintah Inggris. Suriah berhenti karena tebing curam. Yordania berhenti karena cukup. Di Tel Aviv, tiga laporan itu sampai ke satu meja.
+---
+>> Source WhatsApp channel Risalah Amar
