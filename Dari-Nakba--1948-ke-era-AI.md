@@ -29,4 +29,4 @@
 - SAVE AL AQSA — Digital Resistance.  
 
 ---
- ## [Military-AI-Systems](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki/%F0%9F%A4%96-Military-AI-Systems)
+ ## [Military-AI-Systems](https://github.com/BlackAlph4ndr01D/The-Jaffa-Anchor/wiki/%F0%9F%A4%96-Military-AI-Systems) >> [[Nakba 2.0]]
