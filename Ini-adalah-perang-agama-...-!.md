@@ -77,8 +77,8 @@ Dan sejarah, masih ditulis malam ini juga!
 >> Source WhatsApp channel Risalah Amar
  
 
-[[Detail taktik pertempuran di Qastal]]
-[[Hubungan dengan Nakba]]
-[[Perbandingan dengan operasi modern (seperti di Gaza 2023-2026)]]
+- [[Detail taktik pertempuran di Qastal]] 
+- [[Hubungan dengan Nakba]]
+- [[Perbandingan dengan operasi modern (seperti di Gaza 2023-2026)]]
 
 ## [[Wahn Menjadi Nyawa Israel]]
