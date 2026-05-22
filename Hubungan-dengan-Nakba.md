@@ -51,7 +51,7 @@ Ini adalah akar sejarah dari genosida algoritmik yang sedang berlangsung di Gaza
  
 - [[Detail Plan Dalet dan hubungannya dengan Nachshon]]
 - [[Daftar desa yang dihancurkan selama Operasi Nachshon]]
-- [[Atau perbandingan taktik 1948 vs taktik AI saat ini]]
+- [[Perbandingan taktik 1948 vs taktik AI saat ini]] >> ***link*** ke Daftar militer AI part.2
 
  
 ## [[Ini adalah perang agama ... !]]
