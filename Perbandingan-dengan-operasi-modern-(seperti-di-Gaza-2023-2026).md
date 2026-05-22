@@ -1,8 +1,8 @@
 **✅ Analisis Perbandingan: Operasi Nachshon (1948) vs Operasi Modern di Gaza (2023–2026)**
 
-**Judul Wiki Rekomendasi:**  
+ 
 **Dari Nachshon ke Gaza: Evolusi Doktrin Pembersihan Zionis dari Manual ke Algoritmik**
-
+---
 ### Tabel Perbandingan
 
 | Aspek Strategis               | Operasi Nachshon & Qastal (1948)                  | Operasi Gaza 2023–2026 (Iron Swords & lanjutan) | Evolusi |
@@ -52,7 +52,7 @@ Ini bukti bahwa Nakba bukanlah peristiwa masa lalu, melainkan **proses berkelanj
 
  
 - [[Perbandingan Plan Dalet dengan “generative area clearance” di Gaza]]
- - [[perasi lain di 1948]]
+ - [[Operasi lain di 1948]]
  
 
 ## [[Ini adalah perang agama ... !]]
