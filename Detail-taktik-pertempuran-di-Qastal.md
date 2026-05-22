@@ -1,6 +1,5 @@
 **✅ Analisis Taktik Pertempuran Qastal (5–9 April 1948)**
-
-**Judul Wiki Rekomendasi:**  
+ 
 **Pertempuran Qastal: Taktik Ofensif Haganah yang Menjadi Blueprint Operasi Zionis Modern**
 
 Qastal adalah desa Arab strategis di ketinggian yang menguasai Jalan Tel Aviv–Yerusalem. Penguasaan desa ini menjadi kunci Operasi Nachshon.
