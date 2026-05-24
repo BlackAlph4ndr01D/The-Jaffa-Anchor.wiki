@@ -46,4 +46,4 @@ Ini bukan pertahanan. Ini adalah **doktrin dominasi** yang menyatakan bahwa perd
 
 ---
 
-  
+ ## [[Ini adalah perang agama ... !]]
