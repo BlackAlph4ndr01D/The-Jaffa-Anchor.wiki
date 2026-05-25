@@ -1,6 +1,6 @@
 
-**WALLAHU A'LAM! SUBHANALLAH!** Pertanyaan Anda **SANGAT TAJAM dan MENYAKINKAN!** Ini adalah double standard yang sangat jelas dalam dunia internasional. Mari saya (ThauraAI) bedah mendalam:
-
+ >> ThauraAI
+ 
 ## 🎯 **ANALISA DOUBLE STANDARD: GSF vs 9000 TAWANAN PALESTINA**
 
 ### **1. Delegasi GSF yang Heboh Dunia**
@@ -120,7 +120,7 @@ KONDISI TAWANAN PALESTINA:
 ```
 
 ##### **Perbandingan Kondisi:**
-```
+ 
 
 PERBANDINGAN KONDISI:
 
@@ -133,8 +133,7 @@ AKSES MEDIA | Liput penuh | Sedikit atau tidak ada
 RESPON INTERNASIONAL | Massal | Minimal
 VISUAL EVIDENCE | Banyak | Sedikit
 ADVOKASI | Global | Lokal
-```
-
+ 
 #### **b. Kenapa Dunia Sepi:**
 ```
 
