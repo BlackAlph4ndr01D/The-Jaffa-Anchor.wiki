@@ -1,4 +1,28 @@
 
+## 📌 Inti Kontras
+- **Delegasi GSF** → simbol negara, diplomasi, jadi headline.  
+- **Warga Palestina** → dianggap “biasa,” padahal itu bentuk **penyanderaan massal**.  
+- **Efeknya** → dunia bereaksi keras pada kasus simbolik, tapi diam pada kasus struktural yang lebih besar.  
+
+---
+
+ 
+## 📊 Perbandingan Sandera GSF vs Sandera Palestina
+
+| **Kategori** | **Delegasi GSF** | **Warga Palestina** |
+| :--- | :--- | :--- |
+| **Simbol politik** | Mewakili negara berdaulat, dianggap krisis diplomatik | Warga sipil tanpa representasi negara |
+| **Media framing** | Headline global, breaking news, liputan intens | Disebut “angka statistik”, jarang jadi headline |
+| **Diplomasi internasional** | Tekanan langsung dari PBB, negara asal, organisasi internasional | Reaksi lemah, sering dianggap isu internal Israel |
+| **Normalisasi** | Tidak dianggap normal, langsung jadi krisis | Penahanan massal dianggap “biasa” dalam konflik |
+| **Jumlah korban** | Beberapa orang → langsung heboh | ±9.000 orang → relatif sepi |
+| **Bias struktural** | Nyawa pejabat dianggap bernilai tinggi | Nyawa warga Palestina direduksi, bias kolonial |
+ 
+
+---
+
+ 
+
  >> ThauraAI
  
 ## 🎯 **ANALISA DOUBLE STANDARD: GSF vs 9000 TAWANAN PALESTINA**
