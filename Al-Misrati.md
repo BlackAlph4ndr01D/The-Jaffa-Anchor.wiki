@@ -18,3 +18,5 @@ This lack of security has forced many family members to flee their homes and liv
 1. [Yaffa News](https://share.google/wqSNxzEb6upPSguVx)
 2. [Felesteen](https://share.google/GrevI5OulGB2b5ISa)
 3. [Facebook](https://web.facebook.com/arablood48/videos/%D8%A7%D9%84%D9%84%D8%AF-%D8%B4%D8%A7%D9%87%D8%AF%D9%88%D8%A7-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D8%B5%D8%B1%D9%8A%D8%A9%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%85%D8%B5%D8%B1%D8%A7%D8%AA%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%84%D8%AF-%D8%A7%D9%84%D8%AA%D9%8A-%D9%81%D9%82%D8%AF%D8%AA-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-10-%D8%B6%D8%AD/2469670660168671/) 
+4. [Arab](https://www.arab48.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9/2021/09/01/%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84-%D9%85%D8%B4%D8%AA%D8%A8%D9%87-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%82%D8%AA%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%AF)
+5. [GoogleAIView](https://share.google/aimode/XELdZLPFTP8U8nNpg)
