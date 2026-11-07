@@ -13,3 +13,7 @@ The Al-Misrati (or Musrati) family is one of the families hardest hit by organiz
 
 This lack of security has forced many family members to flee their homes and live in other areas or move abroad to escape the ongoing threat of assassination.
 
+> source 
+
+1. [Yaffa News](https://share.google/wqSNxzEb6upPSguVx)
+2. [Felesteen](https://share.google/GrevI5OulGB2b5ISa)
